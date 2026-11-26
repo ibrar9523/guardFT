@@ -1,0 +1,957 @@
+2026-10-29 22:25:42.307357: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\SAYAM\Downloads\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\SAYAM\Downloads\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\venv\Lib\site-packages\keras\src\backend.py:873: The name tf.get_default_graph is deprecated. Please use tf.compat.v1.get_default_graph instead.
+
+2026-10-29 22:25:49.923672: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+C:\Users\SAYAM\Downloads\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\venv\Lib\site-packages\keras\src\initializers\initializers.py:120: UserWarning: The initializer HeUniform is unseeded and being called multiple times, which will return identical values each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initializer instance more than once.
+  warnings.warn(
+Reward weights: {'v2i': 0.1, 'v2v': 0.9, 'energy': 0.05, 'latency': 1.0, 'jitter': 0.2}
+-------------------------------------------
+20
+-------------------------------------------
+------------
+True
+------------
+Loaded pre-trained weights: weight/dqn_weights.h5, weight/GNN_weights.h5
+Mean of the V2I rate is that  193.6897992178887
+Mean of Fail percent is that  0.0
+num_used_blocks 19
+num_used_blocks 17
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 19
+loss is  0.32202637
+loss is  0.28221294
+loss is  0.24300991
+loss is  0.22159737
+loss is  0.1982685
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+loss is  0.19124982
+loss is  0.19475326
+loss is  0.17084417
+loss is  0.17057994
+loss is  0.16353384
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 19
+loss is  0.17334819
+loss is  0.1788241
+loss is  0.16422938
+loss is  0.16427968
+loss is  0.15708525
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+loss is  0.1634962
+loss is  0.16135609
+loss is  0.1580568
+loss is  0.17010716
+loss is  0.17702694
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.17099519
+loss is  0.13571577
+loss is  0.15902303
+loss is  0.15833652
+loss is  0.13818929
+num_used_blocks 20
+num_used_blocks 17
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.1531056
+loss is  0.15724403
+loss is  0.17215899
+loss is  0.1410225
+loss is  0.16366985
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.15832019
+loss is  0.15437952
+loss is  0.12976317
+loss is  0.15816943
+loss is  0.15142536
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 20
+loss is  0.13989201
+loss is  0.13415065
+loss is  0.1446575
+loss is  0.16915008
+loss is  0.15211122
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 16
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 17
+loss is  0.1308099
+loss is  0.16005059
+loss is  0.15174408
+loss is  0.15419118
+loss is  0.15082397
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 20
+update_target_network
+num_used_blocks 19
+loss is  0.20125239
+loss is  0.17443316
+loss is  0.15251875
+loss is  0.16490515
+loss is  0.16544224
+num_used_blocks 20
+Mean of the V2I rate is that  191.35759441700105
+Mean of Fail percent is that  0.009803911956949062
+[fine-tune] round 1 | 20 vehicles | V2I rate 193.69 -> 191.36 | fail 0.0000 -> 0.0098 | accepted
+Mean of the V2I rate is that  162.8228072807295
+Mean of Fail percent is that  0.01485147779629812
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.17003748
+loss is  0.182292
+loss is  0.17708656
+loss is  0.16750997
+loss is  0.14966877
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.15480585
+loss is  0.16770348
+loss is  0.16452198
+loss is  0.17009205
+loss is  0.16367513
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.15109584
+loss is  0.16290383
+loss is  0.16251782
+loss is  0.15944126
+loss is  0.14513212
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.14195138
+loss is  0.15292636
+loss is  0.15896419
+loss is  0.14276314
+loss is  0.15539736
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.16407064
+loss is  0.15898784
+loss is  0.15077835
+loss is  0.15052763
+loss is  0.1543895
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.1496017
+loss is  0.1703561
+loss is  0.15388048
+loss is  0.14398193
+loss is  0.16116329
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12675683
+loss is  0.11712107
+loss is  0.14957456
+loss is  0.12708713
+loss is  0.15475748
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.13200386
+loss is  0.1438884
+loss is  0.14966504
+loss is  0.15115687
+loss is  0.14608178
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12668486
+loss is  0.14558557
+loss is  0.14075765
+loss is  0.14727315
+loss is  0.14050287
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+update_target_network
+num_used_blocks 19
+loss is  0.173558
+loss is  0.14674993
+loss is  0.14509234
+loss is  0.13323402
+loss is  0.13721377
+num_used_blocks 20
+Mean of the V2I rate is that  161.26720351975092
+Mean of Fail percent is that  0.00985221189546212
+[fine-tune] round 2 | 40 vehicles | V2I rate 162.82 -> 161.27 | fail 0.0149 -> 0.0099 | accepted
+Mean of the V2I rate is that  102.12237520877748
+Mean of Fail percent is that  0.03214284566326941
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.16471255
+loss is  0.12555057
+loss is  0.13885912
+loss is  0.13510394
+loss is  0.15866867
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12192029
+loss is  0.16010335
+loss is  0.14744037
+loss is  0.13332099
+loss is  0.1282968
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.13640425
+loss is  0.13857228
+loss is  0.12068419
+loss is  0.1583615
+loss is  0.14389876
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.1323658
+loss is  0.12586983
+loss is  0.14227392
+loss is  0.12939447
+loss is  0.12283687
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.1376972
+loss is  0.12174358
+loss is  0.12039652
+loss is  0.12800136
+loss is  0.122330755
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.14336832
+loss is  0.134251
+loss is  0.10730553
+loss is  0.13068338
+loss is  0.13572523
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.14121115
+loss is  0.13119611
+loss is  0.1423243
+loss is  0.13802764
+loss is  0.112884745
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.124588095
+loss is  0.12009284
+loss is  0.120275915
+loss is  0.113347955
+loss is  0.12530492
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.10331411
+loss is  0.113685295
+loss is  0.14230543
+loss is  0.12552536
+loss is  0.12860161
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+update_target_network
+num_used_blocks 20
+loss is  0.11880555
+loss is  0.12678528
+loss is  0.12758097
+loss is  0.12672386
+loss is  0.13603869
+num_used_blocks 20
+Mean of the V2I rate is that  107.91248912189855
+Mean of Fail percent is that  0.04347824511657786
+[fine-tune] update rejected (performance degraded) -> weights rolled back
+[fine-tune] round 3 | 60 vehicles | V2I rate 102.12 -> 107.91 | fail 0.0321 -> 0.0435 | rolled back
+Mean of the V2I rate is that  162.31921229395473
+Mean of Fail percent is that  0.02040814244067098
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 18
+num_used_blocks 17
+loss is  0.13243148
+loss is  0.13436712
+loss is  0.12703663
+loss is  0.123605795
+loss is  0.14495797
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+loss is  0.13016878
+loss is  0.13841954
+loss is  0.13854596
+loss is  0.13631965
+loss is  0.12851788
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 17
+num_used_blocks 19
+loss is  0.12638
+loss is  0.117229685
+loss is  0.14425132
+loss is  0.10831779
+loss is  0.12134142
+num_used_blocks 20
+num_used_blocks 17
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 19
+loss is  0.15614814
+loss is  0.124500856
+loss is  0.1349028
+loss is  0.12491684
+loss is  0.11675404
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 16
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 17
+num_used_blocks 18
+loss is  0.13841863
+loss is  0.12041207
+loss is  0.118989274
+loss is  0.13244896
+loss is  0.1142185
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 19
+loss is  0.113587216
+loss is  0.12952043
+loss is  0.122611284
+loss is  0.1086736
+loss is  0.13457577
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 18
+num_used_blocks 16
+num_used_blocks 17
+loss is  0.12374753
+loss is  0.13392763
+loss is  0.13737962
+loss is  0.115249425
+loss is  0.1391708
+num_used_blocks 18
+num_used_blocks 16
+num_used_blocks 18
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 18
+num_used_blocks 15
+num_used_blocks 18
+num_used_blocks 19
+loss is  0.12287596
+loss is  0.12566619
+loss is  0.12119655
+loss is  0.12537843
+loss is  0.12484487
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 17
+num_used_blocks 18
+num_used_blocks 18
+num_used_blocks 18
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 17
+loss is  0.1026649
+loss is  0.13694818
+loss is  0.1406001
+loss is  0.13479143
+loss is  0.14428878
+num_used_blocks 19
+num_used_blocks 17
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 17
+num_used_blocks 17
+num_used_blocks 17
+update_target_network
+num_used_blocks 17
+loss is  0.13360584
+loss is  0.129069
+loss is  0.13141082
+loss is  0.14435112
+loss is  0.14090441
+num_used_blocks 18
+Mean of the V2I rate is that  166.55147019029874
+Mean of Fail percent is that  0.03092780316721323
+[fine-tune] update rejected (performance degraded) -> weights rolled back
+[fine-tune] round 4 | 20 vehicles | V2I rate 162.32 -> 166.55 | fail 0.0204 -> 0.0309 | rolled back
+Mean of the V2I rate is that  136.84609356581183
+Mean of Fail percent is that  0.01980197039506416
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.13610813
+loss is  0.14275768
+loss is  0.1340644
+loss is  0.15425682
+loss is  0.13362192
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.11569789
+loss is  0.14261371
+loss is  0.13519803
+loss is  0.14448255
+loss is  0.13106754
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.14310154
+loss is  0.15057915
+loss is  0.11223298
+loss is  0.13114515
+loss is  0.1344825
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.13887048
+loss is  0.11346833
+loss is  0.13656148
+loss is  0.11857418
+loss is  0.12225367
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.14014545
+loss is  0.12771928
+loss is  0.12895192
+loss is  0.1343977
+loss is  0.13684896
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+loss is  0.119117565
+loss is  0.11721598
+loss is  0.11942594
+loss is  0.11938553
+loss is  0.13888788
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12560597
+loss is  0.12120429
+loss is  0.10982906
+loss is  0.14261843
+loss is  0.12480026
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12451901
+loss is  0.108811796
+loss is  0.10475591
+loss is  0.12560546
+loss is  0.12062733
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.14985707
+loss is  0.11244553
+loss is  0.12562591
+loss is  0.13309988
+loss is  0.12583448
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+update_target_network
+num_used_blocks 19
+loss is  0.11554495
+loss is  0.11208518
+loss is  0.117967814
+loss is  0.12754594
+loss is  0.119720556
+num_used_blocks 20
+Mean of the V2I rate is that  141.19859408290577
+Mean of Fail percent is that  0.020304558221036436
+[fine-tune] round 5 | 40 vehicles | V2I rate 136.85 -> 141.20 | fail 0.0198 -> 0.0203 | accepted
+Mean of the V2I rate is that  93.35549628867841
+Mean of Fail percent is that  0.021818173884300407
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12535933
+loss is  0.14405268
+loss is  0.0986247
+loss is  0.12785089
+loss is  0.12441889
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12705562
+loss is  0.12882444
+loss is  0.12866855
+loss is  0.113240644
+loss is  0.12101285
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.12907012
+loss is  0.12726906
+loss is  0.124123365
+loss is  0.13671413
+loss is  0.13386698
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.14227325
+loss is  0.13551152
+loss is  0.11078267
+loss is  0.119962856
+loss is  0.1238088
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.11302421
+loss is  0.119920604
+loss is  0.13409287
+loss is  0.10917519
+loss is  0.14528054
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.1001526
+loss is  0.12604436
+loss is  0.12662798
+loss is  0.10746191
+loss is  0.1063426
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.12262057
+loss is  0.11742625
+loss is  0.09584581
+loss is  0.13127019
+loss is  0.10250424
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+loss is  0.1070424
+loss is  0.10278141
+loss is  0.115734905
+loss is  0.11373271
+loss is  0.1028472
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+num_used_blocks 19
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+loss is  0.10490077
+loss is  0.11960982
+loss is  0.11668885
+loss is  0.09531882
+loss is  0.10736103
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 18
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 20
+num_used_blocks 19
+update_target_network
+num_used_blocks 19
+loss is  0.1139935
+loss is  0.11551522
+loss is  0.12187441
+loss is  0.0943948
+loss is  0.11504065
+num_used_blocks 20
+Mean of the V2I rate is that  100.87817256798263
+Mean of Fail percent is that  0.03597121008229853
+[fine-tune] update rejected (performance degraded) -> weights rolled back
+[fine-tune] round 6 | 60 vehicles | V2I rate 93.36 -> 100.88 | fail 0.0218 -> 0.0360 | rolled back
+Done. Weights: weight/finetune_v2\dqn_weights.h5, weight/finetune_v2\GNN_weights.h5 | log: weight/finetune_v2\finetune_log.csv

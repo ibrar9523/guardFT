@@ -1,0 +1,61 @@
+2026-10-29 22:25:42.307357: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:From C:\Users\SAYAM\Downloads\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\venv\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+WARNING:tensorflow:From C:\Users\SAYAM\Downloads\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\venv\Lib\site-packages\keras\src\backend.py:873: The name tf.get_default_graph is deprecated. Please use tf.compat.v1.get_default_graph instead.
+
+2026-10-29 22:25:49.925984: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+C:\Users\SAYAM\Downloads\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\GNN-and-DRL-Based-Resource-Allocation-for-V2X-Communications-master\venv\Lib\site-packages\keras\src\initializers\initializers.py:120: UserWarning: The initializer HeUniform is unseeded and being called multiple times, which will return identical values each time (even if the initializer is unseeded). Please update your code to provide a seed to the initializer, or avoid using the same initializer instance more than once.
+  warnings.warn(
+-------------------------------------------
+20
+-------------------------------------------
+------------
+True
+------------
+Loaded pre-trained weights: weight/dqn_weights.h5, weight/GNN_weights.h5
+Mean of the V2I rate is that  191.59950437899923
+Mean of Fail percent is that  0.049019583813929506
+[original] 20 veh game 0 | V2I 191.60 | V2V success 0.9510 | power 170.4 mW | 150s
+Mean of the V2I rate is that  132.12930531507106
+Mean of Fail percent is that  0.06701027473697178
+[original] 20 veh game 1 | V2I 132.13 | V2V success 0.9330 | power 181.3 mW | 150s
+Mean of the V2I rate is that  158.50035831377883
+Mean of Fail percent is that  0.0390243712076238
+[original] 20 veh game 2 | V2I 158.50 | V2V success 0.9610 | power 163.7 mW | 141s
+Mean of the V2I rate is that  185.5667542192255
+Mean of Fail percent is that  0.01485147779629812
+[original] 20 veh game 3 | V2I 185.57 | V2V success 0.9851 | power 164.3 mW | 180s
+Mean of the V2I rate is that  139.17253940622894
+Mean of Fail percent is that  0.055837535107850195
+[original] 20 veh game 4 | V2I 139.17 | V2V success 0.9442 | power 178.1 mW | 226s
+Mean of the V2I rate is that  155.32416453904352
+Mean of Fail percent is that  0.03722083443651751
+[original] 40 veh game 0 | V2I 155.32 | V2V success 0.9628 | power 152.0 mW | 429s
+Mean of the V2I rate is that  117.45418066818836
+Mean of Fail percent is that  0.017199012973215487
+[original] 40 veh game 1 | V2I 117.45 | V2V success 0.9828 | power 161.3 mW | 410s
+Mean of the V2I rate is that  135.41406332826375
+Mean of Fail percent is that  0.022670019478584515
+[original] 40 veh game 2 | V2I 135.41 | V2V success 0.9773 | power 165.9 mW | 428s
+Mean of the V2I rate is that  152.64830847840045
+Mean of Fail percent is that  0.012658224643487433
+[original] 40 veh game 3 | V2I 152.65 | V2V success 0.9873 | power 166.3 mW | 616s
+Mean of the V2I rate is that  138.89176490610942
+Mean of Fail percent is that  0.007371005559949495
+[original] 40 veh game 4 | V2I 138.89 | V2V success 0.9926 | power 167.2 mW | 354s
+Mean of the V2I rate is that  116.64544592606556
+Mean of Fail percent is that  0.026058627677747935
+[original] 60 veh game 0 | V2I 116.65 | V2V success 0.9739 | power 169.9 mW | 614s
+Mean of the V2I rate is that  110.26044797878072
+Mean of Fail percent is that  0.013536376728193448
+[original] 60 veh game 1 | V2I 110.26 | V2V success 0.9865 | power 165.3 mW | 634s
+Mean of the V2I rate is that  133.28324061237194
+Mean of Fail percent is that  0.016638932339611924
+[original] 60 veh game 2 | V2I 133.28 | V2V success 0.9834 | power 165.5 mW | 665s
+Mean of the V2I rate is that  112.6860572072941
+Mean of Fail percent is that  0.018121908052403945
+[original] 60 veh game 3 | V2I 112.69 | V2V success 0.9819 | power 169.9 mW | 646s
+Mean of the V2I rate is that  145.52106310097898
+Mean of Fail percent is that  0.016051361789508542
+[original] 60 veh game 4 | V2I 145.52 | V2V success 0.9839 | power 162.5 mW | 691s
